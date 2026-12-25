@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaredecohen.github.io/cypher-site/sitemap.xml
